@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+insurance.csv
+predictions.png
